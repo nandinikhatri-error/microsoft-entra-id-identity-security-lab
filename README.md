@@ -60,6 +60,17 @@ Reviewed tenant audit logs and verified successful activities, including:
 
 All five security group membership assignments were recorded successfully.
 
+## Screenshots
+
+### Entra ID User Accounts
+![Entra ID Users](USERS.png)
+
+### Security Groups
+![Security Groups](GROUPS.png)
+
+### Audit Logs
+![Audit Logs](AUDIT%20LOGS.png)
+
 ## Skills Practised
 
 - Microsoft Entra ID administration
